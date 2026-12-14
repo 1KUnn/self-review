@@ -1,0 +1,8 @@
+*
+!/.gitignore
+!/SKILL.md
+!/README.md
+!/LICENSE
+!/agents/
+!/agents/openai.yaml
+!/EVAL.md

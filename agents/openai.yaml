@@ -1,0 +1,4 @@
+interface:
+  display_name: "个人自检与复盘"
+  short_description: "从真实经历回顾身心状态、判断和行动，找到值得保留或尝试的一步"
+  default_prompt: "用 $self-review 带我做一次月度自检，一次问一个问题。"
